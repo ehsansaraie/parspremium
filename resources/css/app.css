@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: "Vazirmatn", ui-sans-serif, system-ui, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+        "Noto Color Emoji";
+}
+
+/* Persian Font Import */
+@import url("https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+/* RTL Support */
+[dir="rtl"] {
+    direction: rtl;
+    text-align: right;
+}
+
+/* Filament RTL Overrides */
+.fi-admin {
+    direction: rtl !important;
+    text-align: right !important;
+}
+
+.fi-sidebar {
+    right: 0 !important;
+    left: auto !important;
+}
+
+.fi-sidebar-nav-item {
+    text-align: right !important;
+}
+
+.fi-sidebar-nav-item-icon {
+    margin-left: 0.75rem !important;
+    margin-right: 0 !important;
+}
+
+.fi-header {
+    text-align: right !important;
+}
+
+.fi-ta {
+    direction: rtl !important;
+}
+
+.fi-ta-header,
+.fi-ta-cell {
+    text-align: right !important;
+}
+
+.fi-fo {
+    text-align: right !important;
+}
+
+.fi-fo-field-wrp-label {
+    text-align: right !important;
+}
+
+/* Form inputs RTL */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea,
+select {
+    text-align: right !important;
+}
+
+/* Button group RTL */
+.fi-btn-group {
+    flex-direction: row-reverse !important;
+}
+
+/* Topbar RTL */
+.fi-topbar {
+    text-align: right !important;
+}
+
+/* Breadcrumbs RTL */
+.fi-breadcrumbs {
+    text-align: right !important;
+}
+
+/* Filters RTL */
+.fi-filters {
+    text-align: right !important;
+}
+
+/* Search RTL */
+.fi-search {
+    text-align: right !important;
+}
+
+/* Navigation groups RTL */
+.fi-sidebar-nav-group {
+    text-align: right !important;
+}
+
+.fi-sidebar-nav-group-label {
+    text-align: right !important;
+}
+
+/* Stats overview RTL */
+.fi-wi-stats-overview {
+    text-align: right !important;
+}
+
+/* Actions RTL */
+.fi-ac {
+    text-align: right !important;
+}
+
+/* Info list RTL */
+.fi-in {
+    text-align: right !important;
+}
+
+.fi-in-entry {
+    text-align: right !important;
+}
+
+.fi-in-entry-label {
+    text-align: right !important;
+}
+
+.fi-in-entry-value {
+    text-align: right !important;
+}
+
+/* Keep buttons and form elements centered */
+.fi-admin .fi-btn,
+.fi-admin .fi-badge,
+.fi-admin .fi-pagination {
+    text-align: center !important;
+}
+
+/* Keep form inputs right-aligned */
+.fi-admin input,
+.fi-admin textarea,
+.fi-admin select {
+    text-align: right !important;
+}
